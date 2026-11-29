@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumah Tangga Prasetyo — Household Budget</title>
+<meta name="description" content="A household budget site for the Prasetyo family of Bandung: monthly dashboard, transactions, budget planner, savings goals, bills and a plain-language budgeting guide. Works offline.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <h1>Rumah Tangga Prasetyo</h1>
+    <p>One household, one budget. Bandung, Jawa Barat &middot; Budi, Sari and Dimas &middot; All amounts in rupiah.</p>
+  </div>
+</header>
+<nav class="main" aria-label="Main navigation">
+  <div class="wrap">
+    <a href="#/">Dashboard</a>
+    <a href="#/transactions">Transactions</a>
+    <a href="#/planner">Budget planner</a>
+    <a href="#/goals">Savings goals</a>
+    <a href="#/bills">Bills</a>
+    <a href="#/guide">Budget guide</a>
+  </div>
+</nav>
+<main id="app" aria-live="polite">
+  <h2>November 2026 at a glance</h2>
+  <p class="lede">Loading the household budget&hellip;</p>
+</main>
+<footer>
+  <p>Rumah Tangga Prasetyo is an example household built for this site: Budi earns a salary, Sari earns freelance and online-shop income, and Dimas is nine. Every figure on this site is the sum of the month&rsquo;s listed transactions. Your changes are saved only in this browser, on this device, and never sent anywhere. <button type="button" class="small secondary" id="reset-demo">Reset example data</button></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
